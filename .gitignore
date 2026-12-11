@@ -7,3 +7,25 @@ Gemfile.lock
 assets/**/*.html
 assets/**/*.md
 .jekyll-cache
+
+# Cross-platform OS metadata and temporary files
+.obsidian*
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+.Trash-*/
+*~
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
